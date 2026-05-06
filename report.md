@@ -74,13 +74,6 @@ Sample visualizations were generated in:
 Each visualization contains the input image, ground-truth mask, predicted saliency mask, and overlay. The improved model usually produced stronger saliency regions and cleaner object focus, although some predictions remained blurry because the model was trained from scratch at 128 x 128 resolution.
 
 
-Add generated examples from `runs/<run-name>/evaluation/`:
-
-- Input image
-- Ground-truth mask
-- Predicted saliency mask
-- Overlay
-
 ## 8. Learnings
 
 Important observations to discuss:
