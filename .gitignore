@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Keep the repository light. The dataset should be downloaded separately.
+data/raw/
+data/splits/
+
+# Training outputs are regenerated, except final evidence and model artifact.
+runs/**
+!runs/baseline/
+!runs/baseline/evaluation/
+!runs/baseline/evaluation/*.json
+!runs/baseline/evaluation/*.png
+!runs/improved/
+!runs/improved/evaluation/
+!runs/improved/evaluation/*.json
+!runs/improved/evaluation/*.png
+!runs/improved/checkpoints/
+!runs/improved/checkpoints/best_model.pt
+
+.streamlit/
+.DS_Store
+Thumbs.db
