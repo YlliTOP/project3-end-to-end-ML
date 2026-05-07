@@ -19,7 +19,7 @@ This project implements an end-to-end Salient Object Detection (SOD) pipeline in
 
 ## Dataset Layout
 
-Use ECSSD, DUTS, MSRA10K, or another SOD dataset with RGB images and binary masks. Arrange files like this:
+Used ECSSD dataset with RGB images and binary masks. Arrange files like this:
 
 ```text
 data/
